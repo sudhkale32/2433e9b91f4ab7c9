@@ -1,0 +1,5 @@
+Player URL:
+https://sudhkale32.github.io/player/?list=https://raw.githubusercontent.com/sudhkale32/2433e9b91f4ab7c9/refs/heads/master/github_master.m3u8
+
+Direct Playlist URL:
+https://raw.githubusercontent.com/sudhkale32/2433e9b91f4ab7c9/refs/heads/master/github_master.m3u8
